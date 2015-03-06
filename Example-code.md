@@ -1,7 +1,5 @@
 This code will demonstrate the core function pathParallel and generate a file "test.eps".
 
-`
-
     import PathStroke.PathParallel
     import math
     from pyx import *
@@ -47,6 +45,3 @@ This code will demonstrate the core function pathParallel and generate a file "t
     
     
     c.writeEPSfile('test')
-
-`
-
